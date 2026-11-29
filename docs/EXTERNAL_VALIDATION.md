@@ -28,6 +28,12 @@ Rscript --vanilla ffcd_preflight.R
 
 The combination arm had 73 patients and the sequential arm had 77. Allocated strategy, recorded age band, WHO performance status and previous resection were present for all 150. The R file labels its youngest group as under 60, while the manual describes it as under 50. The audit retains the file's labels. Either grouping is insufficient for a model that requires exact age.
 
+## Separate two questions before opening the next trial
+
+For the feature question, we froze three versions of the same Cox model on the same development cohort. The first uses baseline demographics, BMI and assigned regimen. The second adds performance status. The third also includes metastatic burden, liver involvement and baseline LDH. We checked the first two portable scorers against their original software for every development participant and preserved the original third scorer. All three can now be applied to the same patients without refitting. A difference between the second and third will estimate the incremental value of the added features as a group in the new trial.
+
+The comparison with ARCAD asks a different question. It tests which already-developed model gives more accurate absolute risks on the same patients. A model-to-model difference alone cannot identify which individual variable explains it. Both questions still require an appropriate external cohort.
+
 ## Try the paired score calculation
 
 Lock the clinical endpoint, cohort, prediction time, model versions and shared horizon first. Generate the two baseline scores before linking outcomes. Obtain the official comparator or verify a faithful implementation against it. Establish what six months means in days for each model.
