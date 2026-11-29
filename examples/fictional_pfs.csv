@@ -1,0 +1,5 @@
+patient_id,followup_days,pfs_event,risk_a,risk_b
+example1,40,0,0.50,0.50
+example2,100,1,0.60,0.50
+example3,183,1,0.70,0.50
+example4,220,0,0.20,0.50

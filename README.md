@@ -6,6 +6,10 @@ In a collaborative oncology project, I led the evaluation of a patient risk mode
 
 I specified who qualified, what information the model could use and what it had to beat. We compared it with both the group average and a simple measure of physical functioning. We kept patients with missing labs in the evaluation and examined their errors separately. [Read the clinical case study](docs/PROJECT.md) · [My role and the team's work](docs/CONTRIBUTIONS.md)
 
+## Can an independent colorectal cancer trial test two models fairly?
+
+I screened first-line trials against a baseline progression-free survival question. In one public trial extract, 289 records represented 150 people. The extract recorded new lesions and death, but could miss progression from growth of existing tumors. I kept those 150 people out of the model comparison and built a paired scoring check for a trial with the right endpoint. [Trial decisions, runnable checks and sources](docs/EXTERNAL_VALIDATION.md)
+
 ## Three examples you can inspect
 
 | What I investigated | Inspect the evidence |
@@ -18,7 +22,7 @@ I specified who qualified, what information the model could use and what it had 
 
 ![Synthetic trial replay. Error in the estimated treatment difference was 24.4 percentage points with no score, 21.1 with an informative score and 32.3 with a reversed score. Lower is better.](examples/control-error.png)
 
-Even the informative score moved the estimate closer to the full-trial result in only **38 of 56** subsets. My proposed next step is to test whether a frozen score still ranks risk correctly in an independent trial before using it to adjust a treatment-effect estimate. These public examples use fictional records. [Exact calculation and assumptions](examples/WORKED_EXAMPLES.md#what-happens-with-fewer-controls)
+Even the informative score moved the estimate closer to the full-trial result in only **38 of 56** subsets. My proposed next step is to test whether a frozen score still ranks risk correctly in an independent trial before using it to adjust a treatment-effect estimate. These three examples use fictional records. [Exact calculation and assumptions](examples/WORKED_EXAMPLES.md#what-happens-with-fewer-controls)
 
 ## Reproduce the examples
 
