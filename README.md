@@ -10,6 +10,8 @@ I specified who qualified, what information the model could use and what it had 
 
 I screened first-line trials against a baseline progression-free survival question. In one public trial extract, 289 records represented 150 people. The extract recorded new lesions and death, but could miss progression from growth of existing tumors. I kept those 150 people out of the model comparison and built a paired scoring check for a trial with the right endpoint. [Trial decisions, runnable checks and sources](docs/EXTERNAL_VALIDATION.md)
 
+In a subsequent two-hospital analysis, I tested whether adding the number of metastatic organs improved six-month predictions. The direction reversed across hospitals, and the pooled difference was close to zero. [Observed results and reproducible analysis](docs/METASTATIC_ORGAN_COUNT.md)
+
 ## Three examples you can inspect
 
 | What I investigated | Inspect the evidence |
