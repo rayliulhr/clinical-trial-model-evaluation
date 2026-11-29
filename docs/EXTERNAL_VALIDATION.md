@@ -1,6 +1,6 @@
 # Can two models be tested fairly on a new colorectal cancer trial?
 
-Consider two models that predict a patient's risk of progression or death six months after starting first-line treatment. A trial can have the right disease and thousands of records and still answer a different question. We screened three trials, then ran the available checks before examining individual outcomes.
+Consider two models that predict a patient's risk of progression or death six months after starting first-line treatment. A trial can have the right disease and thousands of records and still answer a different question. These decisions illustrate an outcome-blind screen. We ran the available checks before examining individual outcomes.
 
 | Trial | What we could check | Decision |
 |---|---|---|
@@ -11,6 +11,12 @@ Consider two models that predict a patient's risk of progression or death six mo
 The original ARCAD paper drew its validation patients from each contributing trial. A whole independent trial tests how well a score transports to a new setting. Published arm-level survival summaries cannot reveal individual prediction errors. [ARCAD model](https://pmc.ncbi.nlm.nih.gov/articles/PMC6005015/) and [trial appendix](https://ora.ox.ac.uk/objects/uuid%3Ae903443b-6a66-4cd0-ad0a-79ea26ac253f/files/rv692t7586).
 
 Trial sources include the [PARADIGM main paper and data sharing supplement](https://jamanetwork.com/journals/jama/fullarticle/2803803), [later ARCAD analysis](https://doi.org/10.1093/jncics/pkaf042), [TAILOR registry](https://clinicaltrials.gov/study/NCT01228734), [TAILOR publication](https://doi.org/10.1200/JCO.2018.78.3183), [FFCD paper](https://pubmed.ncbi.nlm.nih.gov/21903473/) and [frailtypack data manual](https://cran.r-project.org/web/packages/frailtypack/refman/frailtypack.html).
+
+## Two practical follow-ups
+
+On November 29, 2026, exact registration and sponsor-protocol searches for PARADIGM and TAILOR returned no study on the public Vivli catalogue. A known registration number returned its correct record. Both sponsors describe a route for enquiring about an unlisted study. The PARADIGM main paper has its own data-sharing statement in Supplement 4. Any access depends on study availability, intended use and review. [Vivli enquiries](https://vivli.org/members/enquiries-about-studies-not-listed-on-the-vivli-platform/), [Takeda](https://vivli.org/ourmember/takeda/) and [EMD Serono / Merck KGaA](https://vivli.org/ourmember/emd-serono/).
+
+ITACa offers a separate way to test whether a baseline feature has the same meaning in another trial. Its authors report baseline lactate dehydrogenase (LDH) for 344 of 370 participants. Their published high/normal grouping cannot recover who crossed a different threshold, such as 1.5 times the local upper limit of normal. An external evaluation needs the original value, units, local upper limit and timing, together with each patient's assigned regimen. The relevant FOLFOX4 subgroup came from physician choice within a randomized strategy. A later paper provides a data-request route for its selected cohort. Access to the full trial remains unconfirmed. [LDH study](https://doi.org/10.1371/journal.pone.0134732), [treatment details](https://pmc.ncbi.nlm.nih.gov/articles/PMC6522652/) and [subset data availability](https://pmc.ncbi.nlm.nih.gov/articles/PMC10843252/).
 
 ## Run the public data audit
 
