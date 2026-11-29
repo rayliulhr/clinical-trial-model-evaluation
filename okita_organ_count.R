@@ -65,7 +65,7 @@ fit_predict <- function(train, test, plus, training_weights) {
     sum(w * (pmax(eta, 0) + log1p(exp(-abs(eta))) - y * eta)) + sum(b[-1]^2)/2
   }
   gr <- function(b) drop(crossprod(x, w * (plogis(x %*% b) - y))) + c(0, b[-1])
-  fit <- optim(rep(0, ncol(x)), fn, gr, method = "BFGS", control = list(maxit = 200, reltol = 1e-11))
+  fit <- optim(rep(0, ncol(x)), fn, gr, method = "BFGS", control = list(maxit = 200, reltol = 1e-13))
   if (fit$convergence != 0 || any(!is.finite(fit$par)))
     stop("fit convergence")
   drop(plogis(design(test, plus) %*% fit$par))
