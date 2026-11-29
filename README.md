@@ -12,6 +12,8 @@ I screened first-line trials against a baseline progression-free survival questi
 
 In a subsequent two-hospital analysis, I tested whether adding the number of metastatic organs improved six-month predictions. The direction reversed across hospitals, and the pooled difference was close to zero. [Observed results and reproducible analysis](docs/METASTATIC_ORGAN_COUNT.md)
 
+Two more public releases made the next data requirement concrete. In one cohort, counting the site labels identified 94 people with multiple sites. The paper reported 80 in the same patients. [Reproduce the field checks](docs/BASELINE_FIELD_AUDIT.md)
+
 ## Three examples you can inspect
 
 | What I investigated | Inspect the evidence |

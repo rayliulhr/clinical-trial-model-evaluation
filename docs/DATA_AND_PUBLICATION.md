@@ -10,6 +10,7 @@ The case study describes Hongrui Liu's evaluation work in a collaborative oncolo
 | `paired_pfs.py` | Four fictional patients with two invented baseline risk scores | Common-roster counts and a censoring-adjusted error calculation |
 | `ffcd_preflight.R` | Public FFCD data distributed via the frailtypack R package and retrieved at runtime | Aggregate schema and baseline coverage |
 | `okita_organ_count.R` | Supplementary Table 1 published by Okita and colleagues, supplied locally by the reader | Cross-center prediction errors and intervals |
+| `audit_geo_release.py` and `zhongshan_site_audit.py` | Public GEO matrix and publisher supplementary table supplied locally | Sample counts, field coverage and comparison with published totals |
 
 The Python examples run offline. The optional R audit accepts a local copy or downloads the checksum-pinned public object. The Python simulations illustrate the methods. The two-hospital results are an exploratory analysis using the authors' published data. They do not measure the clinical performance of the team's models. No open-source license has been selected.
 
